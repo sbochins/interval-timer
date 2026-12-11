@@ -1,5 +1,5 @@
 // Bump CACHE version whenever the app shell changes to force an update.
-const CACHE = 'interval-timer-v4';
+const CACHE = 'interval-timer-v7';
 const ASSETS = [
   './',
   './index.html',
@@ -26,8 +26,6 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
-  const url = new URL(req.url);
-
   // App navigations: network-first so new versions load, cache fallback offline.
   if (req.mode === 'navigate') {
     e.respondWith(
@@ -37,19 +35,6 @@ self.addEventListener('fetch', (e) => {
           return res;
         })
         .catch(() => caches.match('./index.html'))
-    );
-    return;
-  }
-
-  // Google Fonts: stale-while-revalidate so the app works offline after first load.
-  if (url.hostname.endsWith('googleapis.com') || url.hostname.endsWith('gstatic.com')) {
-    e.respondWith(
-      caches.open(CACHE).then((c) =>
-        c.match(req).then((cached) => {
-          const network = fetch(req).then((res) => { c.put(req, res.clone()); return res; }).catch(() => cached);
-          return cached || network;
-        })
-      )
     );
     return;
   }

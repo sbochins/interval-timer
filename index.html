@@ -12,9 +12,6 @@
 <link rel="manifest" href="manifest.webmanifest" />
 <link rel="icon" href="favicon.png" type="image/png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;900&family=Archivo+Black&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #0a0a0a;
@@ -34,7 +31,7 @@
   html, body {
     margin: 0; padding: 0; height: 100%;
     background: var(--bg); color: var(--fg);
-    font-family: 'Archivo', system-ui, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
     -webkit-font-smoothing: antialiased;
     user-select: none; -webkit-user-select: none;
     touch-action: manipulation;
@@ -61,9 +58,9 @@
     padding: 20px 24px 8px;
   }
   .brand {
-    font-family: 'Archivo Black', sans-serif;
-    font-size: 13px; letter-spacing: 0.3em;
-    text-transform: uppercase; color: var(--muted);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-weight: 700;
+    font-size: 13px; letter-spacing: .06em;
+    text-transform: none; color: var(--muted);
   }
   .brand::before { content: "■"; margin-right: 10px; color: var(--fg); }
 
@@ -71,9 +68,9 @@
     background: var(--panel);
     border: 1px solid var(--line); border-radius: 10px;
     color: var(--fg);
-    font-family: 'Archivo Black', sans-serif;
-    font-size: 11px; letter-spacing: 0.15em;
-    text-transform: uppercase;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-weight: 700;
+    font-size: 11px; letter-spacing: .04em;
+    text-transform: none;
     padding: 9px 14px;
   }
   .lib-btn:active { background: #1f1f1f; }
@@ -89,12 +86,12 @@
   .lib-row.active { border-color: var(--fg); }
   .lib-row-main { flex: 1; padding: 10px 0; min-width: 0; }
   .lib-name {
-    font-family: 'Archivo Black', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-weight: 700;
     font-size: 16px; letter-spacing: 0.01em;
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   }
   .lib-meta {
-    font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase;
+    font-size: 11px; letter-spacing: .04em; text-transform: none;
     color: var(--muted); font-weight: 700; margin-top: 4px;
   }
   .lib-del {
@@ -106,14 +103,14 @@
 
   .workout-name {
     width: 100%; background: transparent; border: none; color: var(--fg);
-    font-family: 'Archivo Black', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-weight: 700;
     font-size: 28px; letter-spacing: -0.01em;
     padding: 0 24px 12px; outline: none;
   }
   .total-summary {
     padding: 0 24px 16px;
-    font-size: 12px; letter-spacing: 0.2em;
-    text-transform: uppercase; color: var(--muted);
+    font-size: 12px; letter-spacing: .04em;
+    text-transform: none; color: var(--muted);
     font-weight: 700;
   }
 
@@ -135,13 +132,13 @@
   }
   .block-row:active { background: #1f1f1f; }
   .block-name {
-    font-family: 'Archivo Black', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-weight: 700;
     font-size: 16px; letter-spacing: 0.02em;
     display: flex; align-items: center; gap: 10px;
   }
   .swatch { width: 10px; height: 28px; border-radius: 3px; }
   .block-time {
-    font-family: 'Archivo Black', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-weight: 700;
     font-size: 16px; font-variant-numeric: tabular-nums;
     color: var(--muted);
   }
@@ -158,7 +155,7 @@
   .repeat-badge {
     display: inline-block;
     background: var(--fg); color: var(--bg);
-    font-family: 'Archivo Black', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-weight: 700;
     font-size: 11px; letter-spacing: 0.1em;
     padding: 3px 8px; border-radius: 4px; margin-right: 8px;
   }
@@ -170,8 +167,8 @@
   .add-row button {
     height: 48px; background: transparent; color: var(--muted);
     border: 1px dashed var(--line); border-radius: 12px;
-    font-size: 12px; letter-spacing: 0.2em;
-    font-weight: 700; text-transform: uppercase;
+    font-size: 12px; letter-spacing: .04em;
+    font-weight: 700; text-transform: none;
   }
   .add-row button:active { background: #141414; color: var(--fg); }
 
@@ -179,8 +176,8 @@
     margin: 0 24px 24px; height: 72px;
     background: var(--fg); color: var(--bg);
     border: none; border-radius: 14px;
-    font-family: 'Archivo Black', sans-serif;
-    font-size: 20px; letter-spacing: 0.25em;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-weight: 700;
+    font-size: 20px; letter-spacing: .04em;
   }
   .start-btn:active { transform: scale(0.98); }
   .start-btn:disabled { opacity: 0.3; }
@@ -212,17 +209,17 @@
     margin: 0 auto 16px;
   }
   .sheet h3 {
-    font-family: 'Archivo Black', sans-serif;
-    font-size: 14px; letter-spacing: 0.25em;
-    text-transform: uppercase; color: var(--muted);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-weight: 700;
+    font-size: 14px; letter-spacing: .04em;
+    text-transform: none; color: var(--muted);
     margin: 0 0 16px;
   }
 
   .field { margin-bottom: 18px; }
   .field label {
     display: block;
-    font-size: 11px; letter-spacing: 0.2em;
-    text-transform: uppercase; color: var(--muted);
+    font-size: 11px; letter-spacing: .04em;
+    text-transform: none; color: var(--muted);
     font-weight: 700; margin-bottom: 8px;
   }
   .field input[type=text] {
@@ -248,16 +245,16 @@
   }
   .stepper button:active { background: #1f1f1f; }
   .stepper .v {
-    font-family: 'Archivo Black', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-weight: 700;
     font-size: 20px; text-align: center;
     font-variant-numeric: tabular-nums;
   }
   .stepper .v small {
     display: block;
-    font-family: 'Archivo', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
     font-size: 9px; font-weight: 400;
-    letter-spacing: 0.2em; color: var(--muted);
-    margin-top: 1px; text-transform: uppercase;
+    letter-spacing: .04em; color: var(--muted);
+    margin-top: 1px; text-transform: none;
   }
 
   .pills {
@@ -268,8 +265,8 @@
     background: var(--panel);
     border: 1px solid var(--line); border-radius: 10px;
     color: var(--muted);
-    font-size: 11px; letter-spacing: 0.15em;
-    font-weight: 700; text-transform: uppercase;
+    font-size: 11px; letter-spacing: .04em;
+    font-weight: 700; text-transform: none;
   }
   .pills button.active { background: currentColor; border-color: currentColor; }
   .pills button.active span { color: #0a0a0a; }
@@ -289,9 +286,9 @@
     margin-bottom: 10px;
   }
   .sub-seg-title {
-    font-family: 'Archivo Black', sans-serif;
-    font-size: 12px; letter-spacing: 0.2em;
-    color: var(--muted); text-transform: uppercase;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-weight: 700;
+    font-size: 12px; letter-spacing: .04em;
+    color: var(--muted); text-transform: none;
   }
   .sub-seg-remove {
     background: transparent; border: none;
@@ -302,8 +299,8 @@
     width: 100%; height: 44px;
     background: transparent; color: var(--muted);
     border: 1px dashed var(--line); border-radius: 10px;
-    font-size: 11px; letter-spacing: 0.2em;
-    font-weight: 700; text-transform: uppercase;
+    font-size: 11px; letter-spacing: .04em;
+    font-weight: 700; text-transform: none;
     margin-bottom: 18px;
   }
 
@@ -313,8 +310,8 @@
   }
   .sheet-actions button {
     height: 56px; border-radius: 12px; border: none;
-    font-family: 'Archivo Black', sans-serif;
-    font-size: 13px; letter-spacing: 0.25em;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-weight: 700;
+    font-size: 13px; letter-spacing: .04em;
   }
   .sheet-actions .delete {
     background: transparent; border: 1px solid #444; color: #f87171;
@@ -329,26 +326,26 @@
 
   .top-bar {
     display: flex; justify-content: space-between; align-items: center;
-    font-family: 'Archivo Black', sans-serif;
-    font-size: 12px; letter-spacing: 0.25em;
-    text-transform: uppercase; opacity: 0.9;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-weight: 700;
+    font-size: 12px; letter-spacing: .04em;
+    text-transform: none; opacity: 0.9;
   }
   .phase-label {
     text-align: center;
-    font-family: 'Archivo Black', sans-serif;
-    font-size: 20px; letter-spacing: 0.3em;
-    text-transform: uppercase;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-weight: 700;
+    font-size: 20px; letter-spacing: .06em;
+    text-transform: none;
     margin-top: 28px;
   }
   .round-line {
     text-align: center;
-    font-size: 12px; letter-spacing: 0.25em;
+    font-size: 12px; letter-spacing: .04em;
     font-weight: 700;
     margin-top: 6px; opacity: 0.7;
   }
   .countdown {
     flex: 1; display: flex; align-items: center; justify-content: center;
-    font-family: 'Archivo Black', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-weight: 700;
     font-size: 26vh; line-height: 1;
     font-variant-numeric: tabular-nums;
     letter-spacing: -0.04em;
@@ -372,11 +369,11 @@
   }
   .up-chip .swatch { width: 7px; height: 26px; border-radius: 3px; }
   .up-chip .lead {
-    font-size: 9px; letter-spacing: 0.18em;
-    text-transform: uppercase; opacity: 0.7; font-weight: 700;
+    font-size: 9px; letter-spacing: .04em;
+    text-transform: none; opacity: 0.7; font-weight: 700;
   }
   .up-chip .nm {
-    font-family: 'Archivo Black', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-weight: 700;
     font-size: 14px; letter-spacing: 0.01em; white-space: nowrap;
   }
   .up-chip .tm {
@@ -385,8 +382,8 @@
   }
   .up-empty {
     align-self: center;
-    font-size: 12px; letter-spacing: 0.2em;
-    text-transform: uppercase; opacity: 0.7; font-weight: 700;
+    font-size: 12px; letter-spacing: .04em;
+    text-transform: none; opacity: 0.7; font-weight: 700;
     padding: 8px 4px;
   }
   .controls {
@@ -396,8 +393,8 @@
     height: 62px;
     border: 2px solid currentColor; background: transparent; color: inherit;
     border-radius: 14px;
-    font-family: 'Archivo Black', sans-serif;
-    font-size: 13px; letter-spacing: 0.12em;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-weight: 700;
+    font-size: 13px; letter-spacing: .03em;
   }
   .ctrl-btn:active { transform: scale(0.98); }
   .ctrl-btn.primary { background: currentColor; }
@@ -410,6 +407,39 @@
   body.phase-rest     .ctrl-btn.primary span { color: var(--rest); }
   body.phase-cooldown .ctrl-btn.primary span { color: var(--cooldown); }
   body.phase-done     .ctrl-btn.primary span { color: var(--done); }
+  /* System typography and calm, native-app surfaces. */
+  :root { --bg:#0b0b0d; --panel:#1c1c1e; --line:#353539; --fg:#f5f5f7; --muted:#a1a1a6; --warmup:#ff9f0a; --work:#ff453a; --rest:#30d158; --cooldown:#0a84ff; --done:#bf5af2; }
+  html, body, input, button { font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif; }
+  .brand,.lib-btn,.lib-name,.workout-name,.block-name,.block-time,.repeat-badge { font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",sans-serif; letter-spacing:-.025em; font-weight:700; }
+  button:focus-visible, input:focus-visible { outline:3px solid #80bdff; outline-offset:2px; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration:.01ms!important; transition-duration:.01ms!important; } }
+
+#configScreen{width:100%;max-width:640px;margin-inline:auto}
+.brand::before{content:none}.brand{font-size:17px;color:var(--fg)}
+.lib-btn{min-height:44px;color:#a8cfff;border:0;background:transparent;font-size:15px;padding-inline:6px}
+.workout-name{font-size:clamp(26px,7vw,38px);letter-spacing:-.035em}
+.total-summary{font-size:15px;font-variant-numeric:tabular-nums;margin-bottom:0}
+#timeline{display:flex;gap:2px;margin:12px 24px 16px;min-height:8px;border-radius:4px;overflow:hidden}
+#timeline:empty{display:none}
+.block{border:none;background:#181b21;border-radius:15px;cursor:pointer}
+.block:focus-visible,button:focus-visible{outline:2px solid #8cb5ff;outline-offset:2px}
+.block-time,.repeat-children .child{color:#c5cbd6;font-size:16px;font-variant-numeric:tabular-nums}
+.block-name,.repeat-children .lbl{min-width:0;overflow-wrap:anywhere}
+.repeat-badge{background:#303846;color:#f6f8ff}
+.start-btn{letter-spacing:.06em;font-weight:700}
+.add-row button{color:#bdcbe1;background:#16191e;border:0;min-height:44px;font-size:15px}
+#phaseProgress{margin-top:18px;width:100%;height:8px;accent-color:currentColor;border:0;border-radius:4px;overflow:hidden}
+#phaseProgress::-webkit-progress-bar{background:#0003}#phaseProgress::-webkit-progress-value{background:currentColor}
+#timerScreen .countdown{font-size:min(26vh,40vw)}
+@media(max-height:680px){header.top{padding-top:4px}.block-row{padding-block:10px}.start-btn{min-height:54px;padding-block:12px}}
+
+
+#timeline{gap:0}#timeline span+span{box-shadow:inset 1px 0 0 var(--bg)}
+body.phase-work,body.phase-rest,body.phase-warmup,body.phase-cooldown,body.phase-done{color:#080b0e}
+body.phase-work{background:#ff8077}body.phase-rest{background:#65ddaf}body.phase-warmup{background:#ffd283}body.phase-cooldown{background:#89c3ff}body.phase-done{background:#d7befb}
+#timerScreen .ctrl-btn{color:#10141a;border:1px solid #15151585}
+#timerScreen .ctrl-btn.primary{background:#10141a}#timerScreen .ctrl-btn.primary span{color:#fff}
+
 </style>
 </head>
 <body>
@@ -419,8 +449,9 @@
     <span class="brand">Interval</span>
     <button class="lib-btn" id="libBtn">Workouts</button>
   </header>
-  <input class="workout-name" id="workoutName" type="text" placeholder="Workout name" />
+  <input class="workout-name" id="workoutName" type="text" placeholder="Workout name" aria-label="Workout name" />
   <div class="total-summary" id="totalSummary">0:00 total</div>
+  <div id="timeline" aria-hidden="true"></div>
   <div class="blocks" id="blocksList"></div>
   <div class="add-row">
     <button data-add="segment">+ Segment</button>
@@ -434,7 +465,7 @@
     <div id="elapsedLabel">00:00</div>
     <div id="remainingLabel">-00:00</div>
   </div>
-  <div class="phase-label" id="phaseLabel">—</div>
+  <progress id="phaseProgress" max="1" value="0" aria-label="Current interval"></progress><div class="phase-label" id="phaseLabel">—</div>
   <div class="round-line" id="roundLine"></div>
   <div class="countdown" id="countdown">0</div>
   <div class="up-next" id="upNext"></div>
@@ -598,6 +629,14 @@
   function renderConfig() {
     workoutNameEl.value = workout.name;
     totalSummary.textContent = `${fmtTime(totalSeconds())} total`;
+    const timeline = document.getElementById('timeline');
+    timeline.replaceChildren();
+    for (const phase of flatten()) {
+      const part = document.createElement('span');
+      part.style.flexGrow = phase.seconds;
+      part.style.backgroundColor = 'var(--' + phase.intensity + ')';
+      timeline.appendChild(part);
+    }
     blocksList.innerHTML = '';
     workout.blocks.forEach(b => {
       const el = document.createElement('div');
@@ -630,6 +669,11 @@
           </div>
           <div class="repeat-children">${subRows}</div>`;
       }
+      el.setAttribute('role','button');
+      el.tabIndex = 0;
+      el.addEventListener('keydown', e => {
+        if(e.key === 'Enter' || e.key === ' ') { e.preventDefault(); el.click(); }
+      });
       el.addEventListener('click', () => openEditor(b.id));
       blocksList.appendChild(el);
     });
@@ -730,8 +774,8 @@
           </div>
         </div>
         <div class="sheet-actions">
-          <button class="delete" id="deleteBtn">DELETE</button>
-          <button class="save" id="saveBtn">DONE</button>
+          <button class="delete" id="deleteBtn">Delete</button>
+          <button class="save" id="saveBtn">Done</button>
         </div>
       `;
       document.getElementById('segName').addEventListener('input', e => { d.name = e.target.value; });
@@ -761,8 +805,8 @@
           <button class="add-sub" id="addSub">+ Add Segment</button>
         </div>
         <div class="sheet-actions">
-          <button class="delete" id="deleteBtn">DELETE</button>
-          <button class="save" id="saveBtn">DONE</button>
+          <button class="delete" id="deleteBtn">Delete</button>
+          <button class="save" id="saveBtn">Done</button>
         </div>
       `;
       let reps = d.reps;
@@ -1015,6 +1059,7 @@
   }
 
   function finish() {
+    document.getElementById('phaseProgress').value = 1;
     cancelAnimationFrame(rafId);
     releaseWakeLock();
     document.body.className = 'phase-done';
@@ -1056,6 +1101,7 @@
     const remainingMs = run.cumEnds[run.idx] - elapsedMs;
     const seconds = Math.max(1, Math.ceil(remainingMs / 1000));
     countdownEl.textContent = seconds;
+    document.getElementById('phaseProgress').value = 1 - remainingMs / (run.phases[run.idx].seconds * 1000);
 
     if (seconds <= 3 && seconds >= 1 && seconds !== lastBeepSecond) {
       lastBeepSecond = seconds;
