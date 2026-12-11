@@ -1137,7 +1137,7 @@ body.phase-work{background:#ff8077}body.phase-rest{background:#65ddaf}body.phase
   // with no signal) once it's been opened at least once.
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', () => {
-      navigator.serviceWorker.register('sw.js').catch(() => {});
+      navigator.serviceWorker.register('sw.js?v=7', { updateViaCache: 'none' }).catch(() => {});
     });
   }
 
